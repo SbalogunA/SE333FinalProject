@@ -1,0 +1,20 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Temurin JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Build & test with Maven
+        working-directory: codebase
+        run: mvn -U -q clean test site
+      - name: Upload JaCoCo site
+        uses: actions/upload-artifact@v4
+        with:
+          name: jacoco-site
+          path: codebase/target/site/jacoco

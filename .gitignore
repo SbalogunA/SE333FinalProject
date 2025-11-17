@@ -1,0 +1,20 @@
+# Maven
+codebase/target/
+
+# Python venv
+.venv/
+
+# JetBrains IDEA
+.idea/
+
+# Logs / temp
+*.log
+*.tmp
+*.cache
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# MCP metadata
+*.pid
