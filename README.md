@@ -200,3 +200,10 @@ The added test cases didn't affect the displayed overall coverage% of the instru
 
 Similarly, coverage in org.apache.commons.lang3.builder, and specifically StandardToStringStyle,  improved modestly.
 
+> The instruction coverage of org.apache.commons.lang3.reflect improved by 3%, from 63% to 66%.
+>
+> The branch coverage of org.apache.commons.lang3.reflect improved by 2%, from 54% to 56%.
+
+> The instruction coverage of org.apache.commons.lang3.builder improved by 2%, from 87% to 89%.
+> 
+> The branch coverage of org.apache.commons.lang3.builder improved by 1%, from 85% to 86%.
