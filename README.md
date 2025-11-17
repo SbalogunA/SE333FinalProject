@@ -193,6 +193,7 @@ If you changed server.py significantly, restart the server after edits.
 
 ### Increased instruction coverage in:
 > org.apache.commons.lang3.reflect.TypeUtils
+> 
 > org.apache.commons.lang3.builder.StandardToStringStyle
 > Additional paths/branches exercised (null handling, generics, edge case inputs).
 
